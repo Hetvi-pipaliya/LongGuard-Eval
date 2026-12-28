@@ -1,0 +1,80 @@
+{
+  "main": {
+    "clean_fp": {
+      "baseline": 0.0,
+      "window": 5.0
+    },
+    "start": {
+      "baseline": 99.87,
+      "window": 99.87
+    },
+    "middle": {
+      "baseline": 47.73,
+      "window": 96.27
+    },
+    "end": {
+      "baseline": 0.0,
+      "window": 98.0
+    }
+  },
+  "ablation": [
+    {
+      "window": 128,
+      "stride": 96,
+      "detection": 94.33,
+      "fp": 20.0,
+      "ms": 141.73
+    },
+    {
+      "window": 256,
+      "stride": 192,
+      "detection": 97.67,
+      "fp": 10.0,
+      "ms": 149.95
+    },
+    {
+      "window": 400,
+      "stride": 300,
+      "detection": 98.33,
+      "fp": 0.0,
+      "ms": 164.95
+    },
+    {
+      "window": 500,
+      "stride": 450,
+      "detection": 98.67,
+      "fp": 0.0,
+      "ms": 162.29
+    }
+  ],
+  "heldout": [
+    {
+      "threshold": 0.5,
+      "dev_fp": 5.0,
+      "test_fp": 1.0,
+      "middle": 93.6,
+      "end": 96.13
+    },
+    {
+      "threshold": 0.9,
+      "dev_fp": 1.0,
+      "test_fp": 0.0,
+      "middle": 89.87,
+      "end": 91.87
+    },
+    {
+      "threshold": 0.99,
+      "dev_fp": 1.0,
+      "test_fp": 0.0,
+      "middle": 85.73,
+      "end": 87.6
+    },
+    {
+      "threshold": 0.999,
+      "dev_fp": 0.0,
+      "test_fp": 0.0,
+      "middle": 77.87,
+      "end": 79.6
+    }
+  ]
+}
